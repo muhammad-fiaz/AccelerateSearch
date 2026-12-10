@@ -40,7 +40,6 @@
 
 # IDE and editor files
 .idea/
-.vscode/
 *.swp
 *.swo
 *~
@@ -50,11 +49,7 @@ Thumbs.db
 *.sublime-workspace
 
 # Environment files
-.env
-.env.local
 .env.*.local
-.env.production
-.env.staging
 
 # Cargo
 Cargo.lock
@@ -114,6 +109,4 @@ venv/
 
 # Editor configs
 *.code-workspace
-.vscode/settings.json
-.vscode/launch.json
-.vscode/extensions.json
+config.bat
