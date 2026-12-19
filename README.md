@@ -11,6 +11,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/muhammad-fiaz/AccelerateSearch.svg)](https://github.com/muhammad-fiaz/AccelerateSearch/stargazers)
 [![GitHub issues](https://img.shields.io/github/issues/muhammad-fiaz/AccelerateSearch.svg)](https://github.com/muhammad-fiaz/AccelerateSearch/issues)
 [![Platforms](https://img.shields.io/badge/platforms-linux%20%7C%20macos%20%7C%20windows-lightgrey.svg)]()
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 
 </div>
 
@@ -66,14 +67,14 @@ The fastest path. Grab the latest release for your platform from
 ```bash
 # Linux / macOS
 curl -L -o accelerate \
-  https://github.com/muhammad-fiaz/AccelerateSearch/releases/latest/download/accelerate-$(uname -s | tr '[:upper:]' '[:lower:]')-amd64
+ https://github.com/muhammad-fiaz/AccelerateSearch/releases/latest/download/accelerate-$(uname -s | tr '[:upper:]' '[:lower:]')-amd64
 chmod +x accelerate
 sudo mv accelerate /usr/local/bin/accelerate
 accelerate version
 
 # Windows (PowerShell)
 Invoke-WebRequest -Uri "https://github.com/muhammad-fiaz/AccelerateSearch/releases/latest/download/accelerate-windows-amd64.exe" `
-  -OutFile "$env:ProgramFiles\accelerate.exe"
+ -OutFile "$env:ProgramFiles\accelerate.exe"
 & "$env:ProgramFiles\accelerate.exe" version
 ```
 
@@ -89,13 +90,13 @@ cargo install --git https://github.com/muhammad-fiaz/AccelerateSearch --bin acce
 
 # A specific tag (recommended for reproducible builds)
 cargo install --git https://github.com/muhammad-fiaz/AccelerateSearch \
-              --tag v0.0.0 \
-              --bin accelerate
+ --tag v0.0.0 \
+ --bin accelerate
 
 # A specific commit (for pinning in CI)
 cargo install --git https://github.com/muhammad-fiaz/AccelerateSearch \
-              --rev <commit-sha> \
-              --bin accelerate
+ --rev <commit-sha> \
+ --bin accelerate
 ```
 
 The compiled binary lands in `~/.cargo/bin/accelerate` (add
@@ -151,8 +152,8 @@ docker build -t accelerate:local .
 
 # Run, persisting the data dir on the host
 docker run --rm -p 7700:7700 \
-  -v "$PWD/data:/data" \
-  accelerate:local
+ -v "$PWD/data:/data" \
+ accelerate:local
 ```
 
 The full `docker-compose.yml` is in the repository root for a
@@ -168,11 +169,11 @@ accelerate start
 
 # Start with custom options
 accelerate start \
-  --host 0.0.0.0 \
-  --port 7700 \
-  --data-dir /var/lib/accelerate \
-  --log-level info \
-  --master-key $(openssl rand -hex 32)
+ --host 0.0.0.0 \
+ --port 7700 \
+ --data-dir /var/lib/accelerate \
+ --log-level info \
+ --master-key $(openssl rand -hex 32)
 ```
 
 > [!TIP]
@@ -188,10 +189,10 @@ accelerate start \
 ```text
 accelerate --help
 accelerate start [--config FILE] [--host ADDR] [--port N]
-                 [--data-dir DIR] [--master-key KEY] [--log-level LEVEL]
-                 [--env ENV] [--no-color] [--quiet] [--no-banner]
-                 [--no-console] [--no-file] [--disable-auth]
-                 [--no-swagger] [--no-openapi]
+ [--data-dir DIR] [--master-key KEY] [--log-level LEVEL]
+ [--env ENV] [--no-color] [--quiet] [--no-banner]
+ [--no-console] [--no-file] [--disable-auth]
+ [--no-swagger] [--no-openapi]
 accelerate version
 accelerate health [--url URL]
 accelerate snapshot create | list | info NAME | delete NAME | restore --path FILE
@@ -244,7 +245,7 @@ The full reference (deployed to GitHub Pages):
 - [`deployment.md`](./docs/deployment.md): Docker, systemd, and bare-metal deployment.
 - [`development.md`](./docs/development.md): build, test, benchmark, contribute.
 - [`rust-api.md`](./docs/rust-api.md): links to the generated
-  `cargo doc` output.
+ `cargo doc` output.
 
 > [!NOTE]
 > The OpenAPI spec is served at runtime from `/api-docs/openapi.json`
@@ -282,9 +283,13 @@ See [`CONTRIBUTING.md`](./CONTRIBUTING.md) for development setup, code style, an
 
 Copyright 2026 Muhammad Fiaz. Licensed under the [Apache License, Version 2.0](./LICENSE).
 
-## Community & Support
+## Community
 
 - [Open an issue](https://github.com/muhammad-fiaz/AccelerateSearch/issues/new/choose)
 - [Request a feature](https://github.com/muhammad-fiaz/AccelerateSearch/issues/new?template=feature_request.md)
 - [Ask for help](https://github.com/muhammad-fiaz/AccelerateSearch/issues/new?template=help.md)
 - [Star the repository](https://github.com/muhammad-fiaz/AccelerateSearch)
+
+## Support
+
+If this project helps you, support its development through [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz).
